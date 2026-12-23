@@ -1,0 +1,6 @@
+{
+  "name": "JUBAYRIX TRADER",
+  "description": "AI Market Intelligence — educational technical analysis, Gemini AI chart reasoning, and signal fusion research tool.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
